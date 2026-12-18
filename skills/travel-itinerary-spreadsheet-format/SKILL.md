@@ -44,6 +44,12 @@ license: MIT
 
 **Done when:** each scheduled row contains enough information for a traveler to act without mixing unrelated planning notes into the timetable.
 
+### Multi-stop alternatives
+
+Keep a single substitute inline. For divergent routes, label column B 時段／方案 and start every branch row with A, B, etc. and its time. Under one merged date, keep each branch's transit, stops, meals and constraints in contiguous rows, not in another route's notes. Use labels as well as distinct colors. Write shared steps once, marking the join 共通. See [synthetic branch rows](examples/branches.csv); CSV cannot preserve styling or merges.
+
+Read each path independently through the shared booking. For the example, use separate scenario totals outside the expense range: A = `=SUM(K2:K3,K6)`, B = `=SUM(K4:K5,K6)`. Never sum mutually exclusive estimates together. Count shared costs once per scenario. For a trip total include only the chosen scenario and other non-overlapping expenses. If undecided report separate totals, not a combined number. Preserve actual nonrefundable expenses even if a route is dropped.
+
 ## 5. Apply layout and styling
 
 - Follow the print, typography, alignment, color, border, wrapping, and freezing rules in [`references/layout-spec.md`](references/layout-spec.md).
@@ -62,7 +68,7 @@ license: MIT
 
 ## 7. Verify the result
 
-Read the finished sheet back and check:
+Read back each edit before continuing. After inserting rows recheck the date merge, inherited formatting and SUM ranges; compare unchanged costs to the prior total. Read the finished sheet back and check:
 
 1. column order and exact widths;
 2. values, formulas, merges, wrapping, alignment, borders, and frozen row;

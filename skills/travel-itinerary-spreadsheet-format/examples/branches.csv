@@ -1,0 +1,6 @@
+日期,時段／方案,主交通方式,主要區域,地點,推薦美食,類型／推薦餐點,訂位建議／訂位連結,用餐提示／重點特色,備註,費用,成行
+2030-04-01,A 09:00,Bus,Example,Hill,,,,,,5,Estimate
+,A 12:00,Walk,Example,Hill cafe,,,,,,10,Estimate
+,B 09:30,Rail,Example,Bay,,,,,,8,Estimate
+,B 12:30,Walk,Example,Bay cafe,,,,,,12,Estimate
+,共通 18:00,Walk,Example,Central dinner,,,,,,20,Booked
